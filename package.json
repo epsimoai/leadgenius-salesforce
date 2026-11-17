@@ -1,0 +1,30 @@
+{
+    "name": "@epsimoai/leadgenius-salesforce",
+    "version": "1.0.0",
+    "description": "Salesforce ↔ LeadGenius Skill — Export leads from LeadGenius and import them into Salesforce with custom AI fields, FLS deployment, and automated scripts.",
+    "main": "skills/leadgenius-salesforce/SKILL.md",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/epsimoai/leadgenius-salesforce.git"
+    },
+    "keywords": [
+        "agent-skill",
+        "salesforce",
+        "leadgenius",
+        "ai-agent",
+        "lead-import",
+        "crm",
+        "data-migration"
+    ],
+    "author": "Epsimo AI",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/epsimoai/leadgenius-salesforce/issues"
+    },
+    "homepage": "https://github.com/epsimoai/leadgenius-salesforce#readme",
+    "files": [
+        "skills/",
+        "LICENSE",
+        "README.md"
+    ]
+}
