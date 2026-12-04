@@ -18,7 +18,8 @@ metadata:
 
 LeadGenius:
 
-- Sign up: create a LeadGenius account at https://app.leadgenius.app.
+- Sign up: create a LeadGenius account at https://app.leadgenius.app. New accounts get 100 credits after the one-click setup.
+- The same LeadGenius account signs in to ContentGenius (https://app.cgenius.app).
 - Get your API key: in the LeadGenius app, open Settings → API, then create or copy your API key.
 - This skill imports a CSV that you export from the LeadGenius UI (Section 3), so it reads no LeadGenius environment variable.
 

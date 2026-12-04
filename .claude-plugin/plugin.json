@@ -1,0 +1,12 @@
+{
+  "name": "leadgenius-salesforce",
+  "description": "Export LeadGenius leads and import them into Salesforce with custom AI fields, FLS deployment, and automated scripts. Covers Connected App setup, field creation, data mapping, and verification.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Epsimo AI",
+    "url": "https://epsimoai.com"
+  },
+  "homepage": "https://app.leadgenius.app",
+  "repository": "https://github.com/epsimoai/leadgenius-salesforce",
+  "license": "MIT"
+}

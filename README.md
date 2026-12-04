@@ -15,17 +15,61 @@ The `skills` CLI needs Node.js 22.20 or later. The skill's import script needs P
 pip3 install requests python-dotenv
 ```
 
-Supported agent tools:
+### Claude Code
 
-| Agent tool | Command | Project path | Global path (with `-g`) |
-| --- | --- | --- | --- |
-| Claude Code | `npx skills add epsimoai/leadgenius-salesforce -a claude-code` | `.claude/skills/leadgenius-salesforce/` | `~/.claude/skills/leadgenius-salesforce/` |
-| OpenAI Codex CLI | `npx skills add epsimoai/leadgenius-salesforce -a codex` | `.agents/skills/leadgenius-salesforce/` | `~/.agents/skills/leadgenius-salesforce/` |
-| Cursor | `npx skills add epsimoai/leadgenius-salesforce -a cursor` | `.agents/skills/leadgenius-salesforce/` | `~/.cursor/skills/leadgenius-salesforce/` |
-| Kiro (IDE and CLI) | `npx skills add epsimoai/leadgenius-salesforce -a kiro-cli` | `.kiro/skills/leadgenius-salesforce/` | `~/.kiro/skills/leadgenius-salesforce/` |
-| Other tools | `npx skills add epsimoai/leadgenius-salesforce`, then pick the tool | per tool | per tool |
+Install it as a plugin from the [Epsimo AI marketplace](https://github.com/epsimoai/marketplace). In a Claude Code session:
 
-In the Kiro IDE you can also import the skill from GitHub with the URL `https://github.com/epsimoai/leadgenius-salesforce/tree/main/skills/leadgenius-salesforce`. See the [skills CLI agent list](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) for other tools.
+```
+/plugin marketplace add epsimoai/marketplace
+/plugin install leadgenius-salesforce@epsimoai
+```
+
+From a terminal, the same steps are `claude plugin marketplace add epsimoai/marketplace` and `claude plugin install leadgenius-salesforce@epsimoai`. The plugin's skill runs as `/leadgenius-salesforce:leadgenius-salesforce`.
+
+Or install it as a personal skill in `~/.claude/skills/leadgenius-salesforce/` (drop `-g` for the project folder `.claude/skills/leadgenius-salesforce/`):
+
+```bash
+npx skills add epsimoai/leadgenius-salesforce -a claude-code -g
+```
+
+### Claude.ai and Claude Desktop
+
+Build a ZIP that contains the skill folder, not loose files:
+
+```bash
+git clone https://github.com/epsimoai/leadgenius-salesforce
+cd leadgenius-salesforce/skills && zip -r leadgenius-salesforce.zip leadgenius-salesforce
+```
+
+In Claude, open Customize > Skills and upload `leadgenius-salesforce.zip`. Skills need "Code execution and file creation" turned on in Settings > Capabilities. For the skill to call the Salesforce API, also allow network egress (on Team and Enterprise plans, an owner controls the allowed domains).
+
+### Kiro
+
+```bash
+npx skills add epsimoai/leadgenius-salesforce -a kiro-cli
+```
+
+This installs into `.kiro/skills/leadgenius-salesforce/` (with `-g`, `~/.kiro/skills/leadgenius-salesforce/`). In the Kiro IDE you can instead open the Agent Steering & Skills panel, choose + > Import a skill > Import skill from a repository URL, and paste `https://github.com/epsimoai/leadgenius-salesforce/tree/main/skills/leadgenius-salesforce`.
+
+### Cursor
+
+```bash
+npx skills add epsimoai/leadgenius-salesforce -a cursor
+```
+
+This installs into `.agents/skills/leadgenius-salesforce/` (with `-g`, `~/.cursor/skills/leadgenius-salesforce/`). Invoke it with `/` in Agent chat.
+
+### OpenAI Codex
+
+```bash
+npx skills add epsimoai/leadgenius-salesforce -a codex
+```
+
+This installs into `.agents/skills/leadgenius-salesforce/` (with `-g`, `~/.agents/skills/leadgenius-salesforce/`). In Codex you can also ask `$skill-installer` to install `https://github.com/epsimoai/leadgenius-salesforce/tree/main/skills/leadgenius-salesforce`. Invoke it with `$leadgenius-salesforce` or `/skills`.
+
+### Any agent that supports Agent Skills
+
+Run `npx skills add epsimoai/leadgenius-salesforce` and pick your agent, or copy the `skills/leadgenius-salesforce/` folder into the agent's skills folder. See the [skills CLI agent list](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) for supported agents and their paths.
 
 ### Credentials
 
