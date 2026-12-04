@@ -29,7 +29,7 @@ In the Kiro IDE you can also import the skill from GitHub with the URL `https://
 
 ### Credentials
 
-The skill imports a CSV that you export from the [LeadGenius app](https://last.leadgenius.app), so it reads no LeadGenius environment variable. Create a LeadGenius account at https://last.leadgenius.app; if you need a LeadGenius API key for other tools, open Settings → API in the LeadGenius app, then create or copy your API key.
+The skill imports a CSV that you export from the [LeadGenius app](https://app.leadgenius.app), so it reads no LeadGenius environment variable. Create a LeadGenius account at https://app.leadgenius.app; if you need a LeadGenius API key for other tools, open Settings → API in the LeadGenius app, then create or copy your API key.
 
 The import script reads these Salesforce variables from a `.env` file:
 
@@ -48,10 +48,10 @@ You need an active Salesforce org: Developer, sandbox or production. Keep keys o
 
 > Import leads.csv from my LeadGenius export into Salesforce under the campaign "Q1 Campaign", creating the LG_ custom fields if they are missing.
 
-[LeadGenius homepage](https://last.leadgenius.app)
+[LeadGenius homepage](https://app.leadgenius.app)
 
 ## What This Skill Does
-This skill provides a complete, battle-tested workflow for importing [LeadGenius](https://last.leadgenius.app) leads into a Salesforce org, including:
+This skill provides a complete, battle-tested workflow for importing [LeadGenius](https://app.leadgenius.app) leads into a Salesforce org, including:
 - 🔐 **Connected App setup** — Step-by-step Salesforce OAuth2 configuration
 - 📐 **17 custom fields** — AI Score, Qualification, Justification, Next Action, Cold Email, LinkedIn Connect, Seniority, Departments, and more — all prefixed with `LG_`
 - 🔓 **Field-Level Security (FLS)** — Automated SOAP deploy to make custom fields accessible via the API

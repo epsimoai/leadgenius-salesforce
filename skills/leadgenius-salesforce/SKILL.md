@@ -6,7 +6,7 @@ compatibility: Requires Python 3 with the requests and python-dotenv packages, a
 metadata:
   author: Epsimo AI
   version: "1.0.0"
-  homepage: https://last.leadgenius.app
+  homepage: https://app.leadgenius.app
   repository: https://github.com/epsimoai/leadgenius-salesforce
 ---
 
@@ -18,7 +18,7 @@ metadata:
 
 LeadGenius:
 
-- Sign up: create a LeadGenius account at https://last.leadgenius.app.
+- Sign up: create a LeadGenius account at https://app.leadgenius.app.
 - Get your API key: in the LeadGenius app, open Settings → API, then create or copy your API key.
 - This skill imports a CSV that you export from the LeadGenius UI (Section 3), so it reads no LeadGenius environment variable.
 
@@ -109,7 +109,7 @@ pip3 install requests python-dotenv
 
 ### LeadGenius
 
-- An active LeadGenius account (https://last.leadgenius.app)
+- An active LeadGenius account (https://app.leadgenius.app)
 - Leads exported to CSV from the LeadGenius UI
 
 ### Environment File
@@ -249,7 +249,7 @@ else:
 
 ### From the LeadGenius UI
 
-1. Go to https://last.leadgenius.app
+1. Go to https://app.leadgenius.app
 2. Navigate to your **Client** workspace
 3. Select the leads you want to export (or select all)
 4. Click **Export** → **CSV**
